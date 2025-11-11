@@ -41,3 +41,6 @@ core
 
 # OpenMemory (installed via setup script, not committed)
 services/openmemory/
+
+# Local
+thoughts/
